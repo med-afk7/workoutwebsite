@@ -1,0 +1,158 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8faff 0%, #e8f0fe 100%);
+  padding: 40px;
+}
+
+.dashboard-header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 30px 40px;
+  border-radius: 16px;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(30, 60, 114, 0.2);
+}
+
+.dashboard-header h1 {
+  color: white;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.logout-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logout-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.active-workout-card, .start-workout-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(30, 60, 114, 0.1);
+  border: 1px solid rgba(42, 82, 152, 0.1);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.active-workout-card h2, .start-workout-card h2 {
+  color: #1e3c72;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.active-workout-card p, .start-workout-card p {
+  color: #2a5298;
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.active-workout-card strong {
+  color: #1e3c72;
+  font-weight: 600;
+}
+
+.continue-workout-btn, .start-workout-btn {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  border: none;
+  padding: 18px 36px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 8px 20px rgba(30, 60, 114, 0.3);
+  margin-top: 20px;
+}
+
+.continue-workout-btn:hover, .start-workout-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(30, 60, 114, 0.4);
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(30, 60, 114, 0.1);
+  border: 1px solid rgba(42, 82, 152, 0.1);
+}
+
+.stat-card h3 {
+  color: #1e3c72;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 3px solid #e8f0fe;
+  padding-bottom: 15px;
+}
+
+.stat-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.stat-card li {
+  color: #2a5298;
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: 500;
+  padding: 15px;
+  background: #f8faff;
+  border-radius: 8px;
+  border: 2px solid #e8f0fe;
+  transition: all 0.3s ease;
+}
+
+.action-item {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-item:hover {
+  background: #e8f0fe !important;
+  border-color: #2a5298 !important;
+  transform: translateX(5px);
+  color: #1e3c72 !important;
+  font-weight: 600;
+} 
